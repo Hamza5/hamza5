@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Hamza
 
-## Founder of [Scraping Brain](https://scrapingbrain.com) — web scraping made ridiculously simple with natural language.  
+## Founder of [File Brain](https://file-brain.com) — Your Local AI Search Engine.
 ### Specialist in Web Scraping, Web Apps Development, Automation, and AI Engineering.
 
 ---
@@ -14,11 +14,13 @@
 
 ---
 
-## 🧠 Scraping Brain
+## 🧠 File Brain
 
-- Explain what you want in natural language — get structured data out. No CSS selectors or XPath.
-- Built for humans, not robots. Start in minutes, zero setup.
-- Try it here: [scrapingbrain.com](https://scrapingbrain.com)
+- **Find what you mean, not just what you say.** File Brain runs locally on your machine to index and understand your files.
+- **Privacy First:** All indexing and AI processing happens 100% locally on your machine.
+- **Semantic Search:** Understands intent (e.g., search for "worker", find "employee").
+- **Supports Everything:** Extracts content from over 1400+ file formats including PDF, Word, Excel, images (OCR), and more.
+- Try it here: [file-brain.com](https://file-brain.com) or check the repo [Hamza5/file-brain](https://github.com/Hamza5/file-brain)
 
 ---
 
